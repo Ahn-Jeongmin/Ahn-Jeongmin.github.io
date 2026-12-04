@@ -73,6 +73,10 @@ docker compose down
 
 All seven `test/integration_*.sh` scripts are gated by `unit-tests.yml`; run the ones your change touches. Docker note: v1 uses `/srv/jekyll/bin/entry_point.sh` and serves from container-local `/tmp/_site` to avoid host bind-mount write deadlocks.
 
+## Reviewing this personal homepage
+
+Whenever you prepare a local design draft, show it in the reply with an inline screenshot or design image so the owner can decide whether to push it.
+
 ## Before you open a PR
 
 - Keep starter work here; route runtime behavior to the owning plugin repo.
