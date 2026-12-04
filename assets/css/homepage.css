@@ -48,14 +48,14 @@ h2 {
 }
 
 h1 {
-  font-size: 60px;
+  font-size: 50px;
   line-height: 1.15;
 }
 
 .role {
   margin-top: 8px;
   color: var(--blue);
-  font-size: 18px;
+  font-size: 14px;
   line-height: 1.45;
 }
 
@@ -66,7 +66,7 @@ h1 {
 }
 
 .bio p {
-  font-size: 19px;
+  font-size: 15px;
   line-height: 1.57;
   color: var(--text);
 }
@@ -74,7 +74,7 @@ h1 {
 .bio a {
   display: inline-block;
   margin-top: 18px;
-  font-size: 16px;
+  font-size: 12.5px;
   line-height: 1.5;
   color: var(--blue);
   text-underline-offset: 4px;
@@ -100,23 +100,39 @@ section {
 }
 
 h2 {
-  font-size: 26px;
+  font-size: 21px;
   line-height: 1.25;
 }
 h3 {
-  font-size: 20px;
+  font-size: 16px;
   line-height: 1.36;
 }
 
-.entry p {
+.entry p,
+.paper-details {
   margin-top: 8px;
-  font-size: 17px;
+  font-size: 13.5px;
   line-height: 1.55;
   color: var(--text);
 }
 
 .entry + .entry {
   margin-top: 27px;
+}
+
+.entry h3 a {
+  color: var(--blue);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.paper-details {
+  margin-bottom: 0;
+  padding-left: 1.3em;
+}
+
+.paper-details li + li {
+  margin-top: 3px;
 }
 
 @media (max-width: 680px) {
@@ -132,10 +148,10 @@ h3 {
   }
 
   h1 {
-    font-size: clamp(28px, 8.5vw, 38px);
+    font-size: clamp(23px, 7.75vw - 2px, 32px);
   }
   .role {
-    font-size: 15px;
+    font-size: 12px;
     margin-top: 7px;
   }
   .portrait {
@@ -146,7 +162,7 @@ h3 {
     margin-top: 22px;
   }
   .bio p {
-    font-size: 17px;
+    font-size: 13.5px;
   }
   .bio a {
     margin-top: 12px;
@@ -156,14 +172,15 @@ h3 {
     padding: 25px 0 27px;
   }
   h2 {
-    font-size: 24px;
+    font-size: 19.5px;
     margin-bottom: 15px;
   }
   h3 {
-    font-size: 18px;
+    font-size: 14px;
   }
-  .entry p {
-    font-size: 16px;
+  .entry p,
+  .paper-details {
+    font-size: 12.5px;
     margin-top: 7px;
   }
   .entry + .entry {
