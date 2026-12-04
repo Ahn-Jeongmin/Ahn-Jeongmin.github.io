@@ -1,0 +1,172 @@
+:root {
+  color-scheme: light;
+  --ink: #202634;
+  --blue: #244f86;
+  --text: #414955;
+  --line: #dce1e7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  max-width: 944px;
+  margin: 0 auto;
+  padding: 76px 42px 65px;
+}
+
+header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 148px;
+  grid-template-areas: "name photo" "bio photo";
+  column-gap: 56px;
+  padding-bottom: 46px;
+}
+
+.identity {
+  grid-area: name;
+}
+h1,
+h2,
+p,
+h3 {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: 60px;
+  line-height: 1.15;
+}
+
+.role {
+  margin-top: 8px;
+  color: var(--blue);
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.bio {
+  grid-area: bio;
+  margin-top: 24px;
+  max-width: 580px;
+}
+
+.bio p {
+  font-size: 19px;
+  line-height: 1.57;
+  color: var(--text);
+}
+
+.bio a {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--blue);
+  text-underline-offset: 4px;
+}
+
+.portrait {
+  grid-area: photo;
+  justify-self: end;
+  align-self: start;
+  margin-top: 4px;
+  width: 148px;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+section {
+  display: grid;
+  grid-template-columns: 192px minmax(0, 1fr);
+  gap: 32px;
+  border-top: 1px solid var(--line);
+  padding: 34px 0 36px;
+}
+
+h2 {
+  font-size: 26px;
+  line-height: 1.25;
+}
+h3 {
+  font-size: 20px;
+  line-height: 1.36;
+}
+
+.entry p {
+  margin-top: 8px;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.entry + .entry {
+  margin-top: 27px;
+}
+
+@media (max-width: 680px) {
+  main {
+    padding: 36px 24px 30px;
+  }
+
+  header {
+    grid-template-columns: minmax(0, 1fr) 76px;
+    grid-template-areas: "name photo" "bio bio";
+    gap: 0 12px;
+    padding-bottom: 30px;
+  }
+
+  h1 {
+    font-size: clamp(28px, 8.5vw, 38px);
+  }
+  .role {
+    font-size: 15px;
+    margin-top: 7px;
+  }
+  .portrait {
+    width: 76px;
+    margin-top: 0;
+  }
+  .bio {
+    margin-top: 22px;
+  }
+  .bio p {
+    font-size: 17px;
+  }
+  .bio a {
+    margin-top: 12px;
+  }
+  section {
+    display: block;
+    padding: 25px 0 27px;
+  }
+  h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+  .entry p {
+    font-size: 16px;
+    margin-top: 7px;
+  }
+  .entry + .entry {
+    margin-top: 21px;
+  }
+}
