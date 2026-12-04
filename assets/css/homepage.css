@@ -68,8 +68,7 @@ h1 {
   max-width: 580px;
 }
 
-.bio p,
-.contact-row {
+.bio p {
   font-size: 15px;
   line-height: 1.57;
   color: var(--text);
@@ -83,46 +82,11 @@ h1 {
   margin-right: 0.25em;
 }
 
-.bio a,
-.contact-links a {
-  color: var(--blue);
-  text-underline-offset: 4px;
-}
-
-.contact-row,
-.contact-links {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.contact-row {
-  grid-column: 1 / -1;
-  margin-top: 12px;
-}
-
-.contact-links {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.contact-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 24px;
+.bio a {
   font-size: 12.5px;
   line-height: 1.5;
-}
-
-.contact-links svg {
-  width: 14px;
-  height: 14px;
-}
-
-.contact-links svg:not([fill]) {
-  fill: var(--text);
+  color: var(--blue);
+  text-underline-offset: 4px;
 }
 
 .portrait {
@@ -201,17 +165,11 @@ h3 {
   .bio {
     margin-top: 22px;
   }
-  .bio p,
-  .contact-row {
+  .bio p {
     font-size: 13.5px;
   }
-  .bio p + p,
-  .contact-row {
+  .bio p + p {
     margin-top: 10px;
-  }
-  .contact-row,
-  .contact-links {
-    gap: 8px;
   }
   section {
     display: block;
