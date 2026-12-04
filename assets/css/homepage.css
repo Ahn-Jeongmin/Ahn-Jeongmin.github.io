@@ -35,6 +35,41 @@ main {
   padding: 76px var(--gutter) 65px;
 }
 
+#theme-toggle {
+  position: absolute;
+  top: 16px;
+  right: var(--gutter);
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  background: var(--paper);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#theme-toggle:hover {
+  color: var(--blue);
+  border-color: currentColor;
+}
+
+#theme-toggle:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+#theme-toggle svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#theme-toggle[aria-pressed="false"] .sun,
+#theme-toggle[aria-pressed="true"] .moon {
+  display: none;
+}
+
 header {
   display: grid;
   grid-template-columns: minmax(0, 1fr) max-content;
@@ -209,6 +244,9 @@ h3 {
   main {
     --gutter: 24px;
     padding: 58px var(--gutter) 30px;
+  }
+  #theme-toggle {
+    top: 8px;
   }
 
   header {
