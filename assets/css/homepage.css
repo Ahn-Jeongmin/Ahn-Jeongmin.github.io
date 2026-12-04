@@ -25,14 +25,16 @@ main {
 
 header {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 148px;
-  grid-template-areas: "name photo" "bio photo";
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: start;
   column-gap: 56px;
   padding-bottom: 46px;
 }
 
-.identity {
-  grid-area: name;
+.profile {
+  display: grid;
+  justify-items: end;
+  margin: 0;
 }
 h1,
 h2,
@@ -53,14 +55,15 @@ h1 {
 }
 
 .role {
+  justify-self: center;
   margin-top: 8px;
+  text-align: center;
   color: var(--blue);
   font-size: 14px;
   line-height: 1.45;
 }
 
 .bio {
-  grid-area: bio;
   margin-top: 24px;
   max-width: 580px;
 }
@@ -71,9 +74,15 @@ h1 {
   color: var(--text);
 }
 
+.bio p + p {
+  margin-top: 12px;
+}
+
+.bio strong {
+  margin-right: 0.25em;
+}
+
 .bio a {
-  display: inline-block;
-  margin-top: 18px;
   font-size: 12.5px;
   line-height: 1.5;
   color: var(--blue);
@@ -81,9 +90,6 @@ h1 {
 }
 
 .portrait {
-  grid-area: photo;
-  justify-self: end;
-  align-self: start;
   margin-top: 4px;
   width: 148px;
   height: auto;
@@ -141,9 +147,7 @@ h3 {
   }
 
   header {
-    grid-template-columns: minmax(0, 1fr) 76px;
-    grid-template-areas: "name photo" "bio bio";
-    gap: 0 12px;
+    column-gap: 12px;
     padding-bottom: 30px;
   }
 
@@ -164,8 +168,8 @@ h3 {
   .bio p {
     font-size: 13.5px;
   }
-  .bio a {
-    margin-top: 12px;
+  .bio p + p {
+    margin-top: 10px;
   }
   section {
     display: block;
