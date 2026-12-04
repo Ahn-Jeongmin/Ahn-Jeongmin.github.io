@@ -1,9 +1,19 @@
 :root {
   color-scheme: light;
+  --paper: #fff;
   --ink: #202634;
   --blue: #244f86;
   --text: #414955;
   --line: #dce1e7;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #161b22;
+  --ink: #edf1f7;
+  --blue: #9cc5f7;
+  --text: #c5cdd8;
+  --line: #38424e;
 }
 
 * {
@@ -12,15 +22,17 @@
 
 body {
   margin: 0;
-  background: #fff;
+  background: var(--paper);
   color: var(--ink);
   font-family: Arial, Helvetica, sans-serif;
 }
 
 main {
+  --gutter: 42px;
+  position: relative;
   max-width: 944px;
   margin: 0 auto;
-  padding: 76px 42px 65px;
+  padding: 76px var(--gutter) 65px;
 }
 
 header {
@@ -195,7 +207,8 @@ h3 {
 
 @media (max-width: 680px) {
   main {
-    padding: 36px 24px 30px;
+    --gutter: 24px;
+    padding: 58px var(--gutter) 30px;
   }
 
   header {
@@ -252,7 +265,7 @@ h3 {
 
 @media (max-width: 520px) {
   main {
-    padding-inline: 18px;
+    --gutter: 18px;
   }
   header {
     column-gap: 8px;
