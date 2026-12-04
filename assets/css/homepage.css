@@ -1,9 +1,19 @@
 :root {
   color-scheme: light;
+  --paper: #fff;
   --ink: #202634;
   --blue: #244f86;
   --text: #414955;
   --line: #dce1e7;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #161b22;
+  --ink: #edf1f7;
+  --blue: #9cc5f7;
+  --text: #c5cdd8;
+  --line: #38424e;
 }
 
 * {
@@ -12,15 +22,52 @@
 
 body {
   margin: 0;
-  background: #fff;
+  background: var(--paper);
   color: var(--ink);
   font-family: Arial, Helvetica, sans-serif;
 }
 
 main {
+  --gutter: 42px;
+  position: relative;
   max-width: 944px;
   margin: 0 auto;
-  padding: 76px 42px 65px;
+  padding: 76px var(--gutter) 65px;
+}
+
+#theme-toggle {
+  position: absolute;
+  top: 16px;
+  right: var(--gutter);
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  background: var(--paper);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#theme-toggle:hover {
+  color: var(--blue);
+  border-color: currentColor;
+}
+
+#theme-toggle:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+#theme-toggle svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#theme-toggle[aria-pressed="false"] .sun,
+#theme-toggle[aria-pressed="true"] .moon {
+  display: none;
 }
 
 header {
@@ -195,7 +242,11 @@ h3 {
 
 @media (max-width: 680px) {
   main {
-    padding: 36px 24px 30px;
+    --gutter: 24px;
+    padding: 58px var(--gutter) 30px;
+  }
+  #theme-toggle {
+    top: 8px;
   }
 
   header {
@@ -252,7 +303,7 @@ h3 {
 
 @media (max-width: 520px) {
   main {
-    padding-inline: 18px;
+    --gutter: 18px;
   }
   header {
     column-gap: 8px;
