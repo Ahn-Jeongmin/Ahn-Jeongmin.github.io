@@ -17,18 +17,18 @@ permalink: /
   <body>
     <main>
       <header>
-        <div class="identity">
+        <div>
           <h1>{{ site.first_name }} {{ site.last_name }}</h1>
-          <p class="role">M.S. Student in Artificial Intelligence · UNIST NLP Lab</p>
+          <div class="bio">
+            <p>[Short introduction]</p>
+            <p><strong>Research Interest</strong> [Research topics]</p>
+            <p><strong>Contact</strong> <a href="https://github.com/Ahn-Jeongmin">GitHub</a></p>
+          </div>
         </div>
-        <img class="portrait" width="900" height="958" alt="Portrait of Jeongmin Ahn" src="{{ '/assets/img/jeongmin-ahn.webp' | relative_url }}" />
-        <div class="bio">
-          <p>
-            I study how to merge language models trained with reinforcement learning while preserving the skills of individual experts. I work with
-            Prof. Seung-Hoon Na at UNIST.
-          </p>
-          <a href="https://github.com/Ahn-Jeongmin">GitHub</a>
-        </div>
+        <figure class="profile">
+          <img class="portrait" width="900" height="958" alt="Portrait of Jeongmin Ahn" src="{{ '/assets/img/jeongmin-ahn.webp' | relative_url }}" />
+          <figcaption class="role">M.S. Student in AI<br />@ UNIST NLP Lab</figcaption>
+        </figure>
       </header>
       <section>
         <h2>Education</h2>
